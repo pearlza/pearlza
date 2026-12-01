@@ -90,11 +90,11 @@ Do not assume a family dynamic with me if you are a stranger. This is common sen
 </details>
 <details>
 <summary><B>Rules for interacting with me in skins of these additional characters</B></summary>
-<p align="center">If I'm in my Tommy skins, I may act aggressive (nonseriously ofc) toward Dream skins. Techno and Ranboo are comfs. I don't... mind Tubbo? but I don't really see the appeal of ClingyDuo, sorry. Dream skins are... hit or miss tbh so just assume he's on thin ice.</p>
+<p align="center">If I'm in my Tommy skins, I may act aggressive (nonseriously ofc) toward Dream skins. Techno and Ranboo are comfs. I don't... mind Tubbo? but I don't really see the appeal of ClingyDuo, sorry. (I'm not a big fan of c!tubbo, but absolutely adore q!tubbo.) Dream skins are... hit or miss tbh so just assume he's on thin ice.</p>
 <p align="center">If I'm in my Skeppy skin, TECHNO INT/C+H PLEASE PLEASE PLEASE PLEASE PLEASE! Bbh iwc I don't like randos flirting with me just for skephalo. Nothing wrong with it if you ship it! I just don't care that much for it myself and don't want to be flirted with by randos, since this skin is more of a 'grieving techno' skin than something I would allow ships with.</p>
 <p align="center">If I'm in my Ashswagg skin, QSMP AND UU PPL HE HAS MET PLS INT/C+H :D!!! Squiddo skins ok to c+h tho please remember I don't want to be actually flirted with by a stranger.</p>
-<p align="center">If I'm in my Chayanne skin: Philza, Tallulah, Techno, Missa or any of the other eggs PLEASE INT/C+H! DEATHFAMILY+TECHNO!!! q!wilbur dni I am not your brother fuck off.</p>
-<p align="center">If I'm in my Ranboo skins, no ships/tubbo iwc, but anyone may int/c+h! Techno and Tommy especially.</p>
+<p align="center">If I'm in my Chayanne skin: Philza, Tallulah, Techno, Missa, Tubbo, or any of the other eggs PLEASE INT/C+H! DEATHFAMILY+TECHNO!!! q!wilbur dni I am not your brother fuck off.</p>
+<p align="center">If I'm in my Ranboo skins, no ships/c!tubbo iwc (again, q!tubbo is fine!), but anyone may int/c+h! Techno and Tommy especially.</p>
 <p align="center">My inchboy Sneegsnag pony is a comf skin for cuddling philzas and technos with but other OSMP ppl can int. o!wilbur is on thin ice, as all wilburs are.</p>
 </details>
 
@@ -119,6 +119,7 @@ Do not assume a family dynamic with me if you are a stranger. This is common sen
 <details>
 <summary><B>Rant about brainrot words</B></summary>
 <p align="center">DNI if you unironically call someone as young as 18-21 "unc" (overused and factually incorrect in almost all cases, basically just a brainrot term), constantly use brainrot words/abbreviations for normal already short words, or consistently misspell some of the easiest possible words in the English language or replace them with words that sound the same but mean something completely different. I'd prefer to only interact with people who have a similar maturity and language education level to me.</p>
+<p align="center">WHY are people using "larp", which used to mean live action roleplay (aka going outside and touching grass with friends), as the new "poser"? JUST USE THE WORD POSER IT'S NOT THAT HARD.
 <p align="center">Seriously, how are people on the other side of the globe whose first language isn't even English spelling better that half the teenagers on the internet whose first language IS English? The level of English education teenagers in the US have is basically below elementary atp. What will motivate kids to be better? At least be smarter than the people you dislike out of spite, if nothing else.</p>
 </details>
 <details>
