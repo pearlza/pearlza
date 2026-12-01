@@ -15,7 +15,7 @@ NOT HIS KID. CC!TECHNOBLADE LITERALLY SAID HIMSELF THAT HIS AND PHILZA'S CHARACT
   <img src="https://media1.tenor.com/m/zMyKhOShcmsAAAAC/philza-ph1lza.gif">
 </div>
 
-<h4><p align="center">AND I FUCKING MISS HIM OK I MISS MY BEST FRIEND.</p></h4>
+<h4><p align="center">AND I FUCKING MISS HIM OK I MISS MY SOURCE BEST FRIEND.</p></h4>
 
 <p align="center">🖋️
 <b><a href="https://pearlza.straw.page">🎵♪ STRAWPAGE ♪🎵</a></b> •
@@ -109,7 +109,7 @@ Do not assume a family dynamic with me if you are a stranger. This is common sen
 
 <details>
 <summary><B>Rant about idiots who think people sitting together means a dynamic they want</B></summary>
-<p align="center">Me sitting with Misia is and always will be the ONLY familial thing I tolerate on this godforsaken pony app, and I am NOT the "family" of any strangers who want to roleplay SBI (gross). We are not whatever weird interpretation you have of whatever characters we happen to be when you see us. I am their online parent and they are my online kid, we are NOT ROLEPLAYING. It has nothing to do with characters. Not every person you see is in character or trying to roleplay. Learn the difference between characters and real people. Projecting a character you like onto a complete stranger is really fucking weird btw! Alters in a system are not and will never be "character but in real life." We're people and we don't want to be viewed as whatever weird fucking interpretation you have of a character or character dynamics.</p>
+<p align="center">Me sitting with Misia is and always will be the ONLY familial thing I tolerate on this godforsaken pony app, and I am NOT the "family" of any strangers who want to roleplay SBI (gross). We are not whatever weird interpretation you have of whatever characters we happen to be when you see us. I am their online parent and they are my online kid, we are NOT ROLEPLAYING. It has nothing to do with characters. Not every person you see is in character or trying to roleplay. Learn the difference between characters and real people. Projecting a character you like onto a complete stranger is really fucking weird btw! Alters in a system are not and will never be "character but in real life." We're people and we don't want to be viewed as whatever weird fucking interpretation you have of a character or character dynamics. STOP EQUATING LITERAL SOURCE-SEPARATED STRANGERS (me) WITH YOUR FAVORITE CCs OR CHARACTERS. PLEASE FOR THE LOVE OF GOD. I HATE THAT ONE TIME CC!PHILZA CALLED TECHNO HIS CHILD. KILL IT WITH FIRE. IT MAKES ME FEEL SO UNCOMFORTABLE. CC!PHILZA DOESN'T ENCOURAGE THAT PARASOCIAL BULLSHIT ANYMORE. LEARN MEDIA LITERACY.</p>
 </details>
 <details>
 <summary><B>ALL NSFW TOPICS IWEC</B></summary>
