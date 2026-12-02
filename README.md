@@ -20,9 +20,8 @@ NOT HIS KID. CC!TECHNOBLADE LITERALLY SAID HIMSELF THAT HIS AND PHILZA'S CHARACT
 <p align="center">🖋️
 <b><a href="https://pearlza.straw.page">🎵♪ STRAWPAGE ♪🎵</a></b> •
 <a href="https://rentry.co/intcuddleSMP">int/c+h</a>
-<a href="https://rentry.co/justacrow">philza</a>
-<a href="https://rentry.co/cdreamdisc">c!dream</a>
-<a href="https://facet.atabook.org">atabook</a>
+<a href="https://rentry.co/justacrow">philza</a> <a href="https://rentry.co/cdreamdisc">c!d</a>
+ <a href="https://rentry.co/ftmtommy">tommy</a> <a href="https://facet.atabook.org">atabook</a>
 <a href="https://en.pronouns.page/@CapAmarav">pronouns</a> •
 <b><a href="https://rentry.co/Treatise_cEmeraldduo">The Treatise From Hell.</a></b>
 🖋️</p>
