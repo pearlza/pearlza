@@ -38,7 +38,7 @@ So many people have made me uncomfortable I think it's time to return the fuckin
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=savannahcat91&cover_image=true&theme=default&show_offline=false&background_color=161231&interchange=true&profanity=false&hide_remaster=false&bar_color_cover=true">
   </a>
 <br/>
-[📍] In front of cave. Too awkward/scared of strangers being weird to int/c+h unprompted. Open c+h if you read this repository and you're chill.</p>
+[📍] In front of cave. Too scared of strangers being weird to int/c+h unprompted. Open c+h if you read this repository and you're chill.</p>
 
 ***
 
