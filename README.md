@@ -16,7 +16,11 @@ NOT HIS KID. CC!TECHNOBLADE LITERALLY SAID HIMSELF THAT HIS AND PHILZA'S CHARACT
 </div>
 
 <h4><p align="center">AND I FUCKING MISS HIM OK I MISS MY BEST FRIEND AND SOULMATE.</p></h4>
-<p align="center"><del>so fucking tired of sbi i'm about to start shipping techza on main</del></p>
+<details>
+<summary align="center"><i>"why can't I be mentally ill too" rant</i></summary>
+<p align="center"><del>so fucking tired of sbi i'm about to start shipping techza on main.</del><br/>
+So many people have made me uncomfortable I think it's time to return the fucking favor. Publicly shipping characters I love that I already shipped privately will be very, <i>very</i> cathartic. How about I go even more overkill and yumeship with c!techno while being c!philza, that's basically what I was doing already. Everyone else gets to be mentally ill so here's my fucking villain arc ig. I'm not this fandom's fucking doormat.</p>
+</details>
 
 <p align="center">🖋️
 <b><a href="https://pearlza.straw.page">🎵♪ STRAWPAGE ♪🎵</a></b> •
