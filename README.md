@@ -9,14 +9,14 @@ $\color{#37642f}{\textsf{︶︶︶︶︶︶︶︶︶︶︶}}$</p></h3>
 
 <h4><p align="center">C!TECHNO IS C!PHILZA'S
 <a href="https://rentry.co/Treatise_cEmeraldduo">OLD FRIEND,</a>
-NOT HIS KID. CC!TECHNOBLADE LITERALLY SAID HIMSELF THAT HIS AND PHILZA'S CHARACTERS ARE CANONICALLY OLD FRIENDS AFTER PEOPLE (half the fanbase and fucking W*lbur) KEPT BUTCHERING HIS CHARACTER WITH THE STUPID FAMILY HEADCANON. SBI ARE NOT RELATED, THEY ARE FRIENDS.</p></h4>
+NOT HIS KID. CC!TECHNOBLADE LITERALLY SAID HIMSELF THAT HIS AND PHILZA'S CHARACTERS ARE CANONICALLY OLD FRIENDS AFTER PEOPLE (half the fanbase and W*lbur) KEPT BUTCHERING HIS CHARACTER WITH THE STUPID FAMILY HEADCANON. SBI ARE NOT RELATED, THEY ARE FRIENDS.</p></h4>
 
 <div align="center">
   <img src="https://media1.tenor.com/m/zMyKhOShcmsAAAAC/philza-ph1lza.gif">
 </div>
 
 <h4><p align="center">AND I FUCKING MISS HIM OK I MISS MY BEST FRIEND AND SOULMATE.</p></h4>
-<p align="center">so fucking tired of sbi i'm about to start shipping techza on main i hate your fucking family ok i want my immortal soulmates.</p>
+<p align="center"><del>so fucking tired of sbi i'm about to start shipping techza on main</del></p>
 
 <p align="center">🖋️
 <b><a href="https://pearlza.straw.page">🎵♪ STRAWPAGE ♪🎵</a></b> •
